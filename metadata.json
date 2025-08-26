@@ -1,0 +1,5 @@
+{
+  "name": "React MERN Auth Frontend",
+  "description": "A sleek and modern frontend for a user authentication system, designed to integrate with a MERN stack backend. It features login, registration, and simulated SSO, all styled with Tailwind CSS for a premium user experience.",
+  "requestFramePermissions": []
+}
